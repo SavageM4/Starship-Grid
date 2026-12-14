@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Starship Grid</string>
+    <string name="title_subtitle">TACTICAL PIXEL DEFENSE SYSTEM</string>
+    <string name="action_launch">LAUNCH MISSION</string>
+    <string name="action_station_hub">STATION HUB</string>
+    <string name="action_codex">SHIP &amp; TURRET CODEX</string>
+    <string name="action_back">BACK</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RETRY SECTOR</string>
+    <string name="action_next_sector">NEXT SECTOR</string>
+    <string name="action_salvage">SALVAGE</string>
+    <string name="action_upgrade">UPGRADE</string>
+    <string name="action_barrage">ION BARRAGE</string>
+</resources>

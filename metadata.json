@@ -1,0 +1,6 @@
+{
+  "name": "Starship Grid",
+  "description": "Retro grayscale pixel-art starship tower defense game inspired by classic DS arcade defense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
